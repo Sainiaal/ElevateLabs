@@ -6,24 +6,6 @@ This repository contains the tasks and projects completed during my Data Analyti
 
 The internship involved completing 8 individual tasks covering different aspects of data analytics, followed by 2 projects where I applied analytical techniques to explore datasets, identify patterns, and generate meaningful insights.
 
-📂 Repository Structure
-
-Elevate-Labs-Internship/
-│
-├── Task-1/
-├── Task-2/
-├── Task-3/
-├── Task-4/
-├── Task-5/
-├── Task-6/
-├── Task-7/
-├── Task-8/
-│
-├── Projects/
-│   ├── Customer-Churn-Analysis/
-│   └── Shark-Tank-Analysis/
-│
-└── README.md
 
 📅 Internship Tasks
 
@@ -88,8 +70,6 @@ Total Deliverables| 10
 Sainiaal Khan
 
 Aspiring Data Analyst | Data Science & AI
-
-"GitHub Profile" (https://github.com/Sainiaal)
 
 ---
 
